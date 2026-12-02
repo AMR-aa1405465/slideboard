@@ -1,6 +1,6 @@
 # Slideboard
 
-Slideboard is a Chrome extension for arranging slides from multiple PDFs on A4 pages and exporting layouts offline. Add PDFs as you work, select a placed slide to crop it, and use Undo or Redo to revisit edits in the current session.
+Slideboard is a Chrome extension for arranging slides from multiple PDFs on A4 pages and exporting layouts offline. Add PDFs as you work, select a placed slide to crop it, drag inside a crop to move it, resize it with the edge or corner handles, and use Undo or Redo to revisit edits in the current session.
 
 ## Install on Chrome
 
